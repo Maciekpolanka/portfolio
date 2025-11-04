@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+      <div class="logo">Twoja restauracja</div>
+      <nav>
+        <ul>
+        <li><a href="#hero">Home</a></li>
+          <li><a href="#onas">O nas</a></li>
+          <li><a href="#godziny">Godziny otwarcia</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#rezerwacja">Rezerwacja</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    </header>
+    <section id="hero">
+        <div class="hero-content">
+            <h2><b>Witamy</b></h2>
+            <p><b>Zapraszamy na prawdziwa podróż kulinarna po Włoszech!</b></p>
+             <a href="#rezerwacja" class="button_rezerwacja">Zarezerwuj termin</a>
+        </div>
+    </section>
+
+    <section id="onas">
+        <h1>O Nas</h1>
+        <div class="container-onas">
+          <p>Witamy w La Bella Vita, miejscu, gdzie włoska pasja do jedzenia spotyka się z rodzinną atmosferą.
+Od ponad dziesięciu lat serwujemy potrawy inspirowane tradycyjną kuchnią południowych Włoch — pełne aromatów, świeżych ziół i najwyższej jakości składników sprowadzanych prosto z Italii.
+
+Nasza kuchnia to połączenie prostoty i autentyczności: domowy makaron, dojrzewające sery, soczyste pomidory i oliwa z oliwek, która nadaje każdemu daniu wyjątkowy charakter.
+
+W La Bella Vita wierzymy, że posiłek to coś więcej niż jedzenie — to chwila, którą warto celebrować. Dlatego dbamy o każdy detal: od smaku potraw, przez włoską muzykę w tle, po przytulne wnętrze przypominające rodzinne trattorie z Neapolu.
+
+Przyjdź i poczuj prawdziwy smak dolce vita — z kieliszkiem wina, w gronie bliskich, tak jak we Włoszech.</p>
+
+        </div>
+    </section>
+
+    <section id="godziny">
+  <h1>Godziny otwarcia</h1>
+  <div class="container-godziny">
+    <div class="godziny-lista">
+      <div><span>Poniedziałek</span><span> 10:00 – 21:00</span></div>
+      <div><span>Wtorek</span><span> 10:00 – 21:00</span></div>
+      <div><span>Środa</span><span> 10:00 – 21:00</span></div>
+      <div><span>Czwartek</span><span> 10:00 – 21:00</span></div>
+      <div><span>Piątek</span><span> 12:00 – 23:00</span></div>
+      <div><span>Sobota</span><span> 12:00 – 23:00</span></div>
+      <div><span>Niedziela</span><span> 12:00 – 20:00</span></div>
+    </div>
+  </div>
+</section>
+  
+    <section id="opinie">
+      <h1>Nasze opinie:</h1>
+      <div class="container-opinie">
+        <div class="opinia-karta">
+          <p>„Świetna obsługa i smak jak we włoszech! Polecam!”</p>
+          <span>— Michał K.</span>
+        </div>
+        <div class="opinia-karta">
+          <p>„Najlepszy restauracja w mieście, zawsze wychodzę zadowolona.Super jedzenie.”</p>
+          <span>— Karolina W.</span>
+        </div>
+        <div class="opinia-karta">
+          <p>„Profesjonalizm i miła atmosfera — 10/10.”</p>
+          <span>— Tomasz L.</span>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="rezerwacja">
+      <H1>Rezerwacja:</H1>
+      <p>Termin rezerwacji minimum 3 dni przed wybraną datą!</p>
+
+
+    <form action="admin/zapisz_rezerwacje.php" method="GET">
+      <input type="date" id="data" class="data" name="data" required>
+      <input type="time" id="godzina" class="godzina" name="godzina" required>
+      <input type="text" id="imie_nazwisko" class="imie_nazwisko" name="imie_nazwisko" placeholder="Imię i nazwisko" required>
+      <input type="number" id="numer" class="numer" name="numer" placeholder="Numer telefonu" required>
+      <input type="email" id="email" class="email" name="email" placeholder="Adres email" required>
+
+      <button type="submit">Rezerwuj</button>
+    </form>
+
+
+
+
+
+
+    </section>
+    <section id="kontakt">
+  <h1>Kontakt</h1>
+
+  <div class="kontakt-container">
+    <div class="kontakt-info">
+      <h2>La Bella Vita</h2>
+      <p><strong>Adres:</strong> ul. Romańska 12, 00-123 Warszawa</p>
+      <p><strong>Telefon:</strong> <a href="tel:+48123456789">+48 123 456 789</a></p>
+      <p><strong>Email:</strong> <a href="mailto:kontakt@labellavita.pl">kontakt@labellavita.pl</a></p>
+      <p><strong>Media społecznościowe:</strong></p>
+      <div class="socials">
+        <a href="">Instagram</a> · <a href="">Facebook</a> · <a href="">TripAdvisor</a>
+      </div>
+    </div>
+
+    <div class="kontakt-mapa">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2433.4722640650283!2d21.01178807623951!3d52.22967597975956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc6697901f1d%3A0xa807d1e8d5fbb3a7!2sWarszawa!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl" 
+        width="100%" 
+        height="250" 
+        style="border:0; border-radius: 10px;"
+        allowfullscreen="" 
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+
+
+    
+</body>
+<footer>
+  <p>&copy; 2025  Restauracja | Wykonanie: Jakub Uliasz</p>
+</footer>
+</html>
